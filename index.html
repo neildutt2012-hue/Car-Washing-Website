@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ND Mobile Auto Detailing</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0d0d0d;
+            color: white;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(to bottom, #111, #000);
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 18px;
+            color: #aaa;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .packages {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #1a1a1a;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #333;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #00c3ff;
+        }
+
+        .price {
+            font-size: 22px;
+            margin: 10px 0;
+            color: #00ff99;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #000;
+            color: #666;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background-color: #00c3ff;
+            color: black;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background-color: #00ff99;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ND Mobile Auto Detailing</h1>
+    <p>Precision. Clean. Perfection.</p>
+    <a href="#contact" class="button">Book Now</a>
+</header>
+
+<section>
+    <h2>Our Packages</h2>
+    <div class="packages">
+
+        <div class="card">
+            <h3>Basic Wash</h3>
+            <div class="price">$35</div>
+            <p>• Foam wash<br>
+               • Wheel clean<br>
+               • Tire shine<br>
+               • Light vacuum</p>
+        </div>
+
+        <div class="card">
+            <h3>Interior Reset</h3>
+            <div class="price">$60</div>
+            <p>• Deep vacuum<br>
+               • Fabric cleaning<br>
+               • Leather clean & condition<br>
+               • Dashboard wipe<br>
+               • New car scent</p>
+        </div>
+
+        <div class="card">
+            <h3>Full Detail</h3>
+            <div class="price">$120</div>
+            <p>• Full exterior wash<br>
+               • Full interior detail<br>
+               • Wax protection<br>
+               • Windows detailed</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Mobile detailing service. Message to book your appointment.</p>
+    <p><strong>Email:</strong> your@email.com</p>
+    <p><strong>Phone:</strong> 000-000-0000</p>
+</section>
+
+<footer>
+    © 2026 ND Mobile Auto Detailing
+</footer>
+
+</body>
+</html>
